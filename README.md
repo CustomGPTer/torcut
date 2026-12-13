@@ -12,6 +12,49 @@
 
 TorCut is a complete video editor: trim, music, text, stickers, filters, effects, transitions, picture-in-picture, keyframes and speed curves, plus on-phone captions, AI Trim and background removal. No internet, no adverts, no watermark.
 
+### Editing
+
+- **Trim, cut and split:** Drag the handles on the timeline, or trim exactly with Keep, Cut and Split.
+- **Speed and curves:** 0.1× to 100×, plus Montage, Hero, Bullet, Jump cut and Flash curves, or your own points, with pitch kept.
+- **Reverse and freeze:** Play any clip backwards, or hold a frame.
+- **Keyframes:** Move, resize, turn and fade clips, text, stickers and PIP over time.
+- **Canvas:** 9:16, 1:1, 16:9 and more, with a colour or blurred background.
+- **Undo everything:** Every change can be undone and redone. Projects save themselves.
+
+### Music and sound
+
+- **Music library:** 12 free tracks and 63 sound effects, plus your own songs and the sound of any video.
+- **Voice-over:** Record straight onto the timeline.
+- **Beat marks:** Find the beat automatically; clips and text snap to it.
+- **Auto-ducking:** Music dips by itself whenever someone speaks.
+- **Reduce noise:** Clean up wind, hum and fans.
+- **Voice effects:** 11 voices, from Robot and Chipmunk to Radio and Cave.
+
+### Look and feel
+
+- **Filters:** 48 filters with Adjust, HSL, Curves and your own .cube LUTs.
+- **Effects:** About 100 effects on their own track.
+- **Transitions:** 29 transitions between clips.
+- **Text:** 50 fonts, colours, gradients, outlines, shadows and animations, plus 16 templates.
+- **Stickers:** Original stickers and 517 emoji, or turn a photo into a sticker.
+- **Picture-in-picture:** Masks, blend modes, chroma key, borders and cut-out.
+
+### On-phone AI
+
+- **Captions:** Word-by-word captions in 40+ languages, 12 looks, highlighting and .srt files.
+- **AI Trim:** Cuts out long pauses and filler words like 'um'.
+- **Cut-out:** Removes the background behind people in clips, PIP and photo stickers.
+- **Enhance:** Brighter, sharper and richer in one tap.
+
+### Tools and extras
+
+- **Compress:** Make big videos smaller, with the before and after size.
+- **Video to MP3:** Save a video's sound as MP3, M4A or WAV.
+- **Merge:** Join videos in one go.
+- **Slideshow:** Photos with gentle movement, fades and music.
+- **Backups:** Back up a project to one file and restore it on any phone.
+- **Help with demos:** 38 answers and 10 animated demos built in.
+
 ## Download the TorCut APK
 
 - **Official download:** [torusapps.com/torcut](https://torusapps.com/torcut/), with the app's screens, release notes and privacy X-ray.
