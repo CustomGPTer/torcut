@@ -1,7 +1,7 @@
-**TorCut 1.2.3**: saving fixed.
+**TorCut 1.2.4**: tidy up your drafts.
 
-- **Saving works again on newer phones**: on Android 15 and later, pressing SAVE closed TorCut instead of saving your video. It now saves as normal, and carries on in the background if you leave the app
-- **No more sudden closes**: if Android ever won't let a save start, TorCut tells you and lets you try again instead of closing
+- **Delete lots of drafts at once**: in Drafts, long-press a draft or tap Select, tick the ones you want (or Select all) and tap the bin. Your original videos and photos are never touched
+- **Saving works on newer phones** (from 1.2.3): on Android 15 and later, pressing SAVE no longer closes TorCut
 
 Sound packs for MUSIC › PACKS are attached below too: Ambience, Cinematic & More and Music Pack 1.
 
