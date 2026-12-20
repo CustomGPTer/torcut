@@ -1,10 +1,7 @@
-**TorCut 1.2.2**: smoother editing.
+**TorCut 1.2.3**: saving fixed.
 
-- **Plays right through**: the preview no longer stops where one clip ends and the next begins. At the end of the video it stops; press Play to watch again from the start
-- **Text that keeps up with your finger**: moving, resizing and turning text is now instant, and the corner buttons work even when they sit past the edge of the video
-- **Text always fits**: typing more makes the text smaller instead of running off the screen; drag the corner button to make it bigger or smaller
-- **Bigger preview while typing**: touch the video to put the keyboard away; tap the text, the text box or the keyboard button to bring it back
-- **Browse everything in one go**: Filters, Effects, Transitions, Stickers and sound effects now scroll through every item in one row. The category pill lights up as you go, and tapping a pill jumps straight to it
+- **Saving works again on newer phones**: on Android 15 and later, pressing SAVE closed TorCut instead of saving your video. It now saves as normal, and carries on in the background if you leave the app
+- **No more sudden closes**: if Android ever won't let a save start, TorCut tells you and lets you try again instead of closing
 
 Sound packs for MUSIC › PACKS are attached below too: Ambience, Cinematic & More and Music Pack 1.
 
