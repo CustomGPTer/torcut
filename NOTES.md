@@ -1,7 +1,8 @@
-**TorCut 1.2.4**: tidy up your drafts.
+**TorCut 1.2.5**: pictures fixed.
 
-- **Delete lots of drafts at once**: in Drafts, long-press a draft or tap Select, tick the ones you want (or Select all) and tap the bin. Your original videos and photos are never touched
-- **Saving works on newer phones** (from 1.2.3): on Android 15 and later, pressing SAVE no longer closes TorCut
+- **Draft covers**: every draft now shows a picture of its first clip in Home and Drafts, including drafts you saved without editing. Older drafts get theirs the next time you open Drafts
+- **Saved video picture**: after saving, the finished screen shows your video's own first picture in its real shape, instead of a blank black box
+- **Delete lots of drafts at once** (from 1.2.4): long-press a draft or tap Select, tick the ones you want and tap the bin
 
 Sound packs for MUSIC › PACKS are attached below too: Ambience, Cinematic & More and Music Pack 1.
 
