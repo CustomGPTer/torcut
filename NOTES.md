@@ -1,12 +1,10 @@
-**TorCut 1.2.6**: a big round of fixes.
+**TorCut 1.2.7**: music that plays when it should, and follows your video.
 
-- **Safer backups**: backups now carry every file a project uses and leave out discarded recordings and cached covers. If media is missing, you're asked before an incomplete repair draft opens
-- **Saving and exporting**: project saving, import, duplication and export now cope properly with failed writes and cancelling. Sound-pack updates and imported fonts no longer overwrite earlier files
-- **Editing fixes**: trim, cut, split, speed changes, linked captions, keyframes, picture-in-picture, transitions, cutout, colour, masks, sound, text and subtitles
-- **Lossless reverse**: reversing a clip no longer loses any extra quality
-- **Face masks**: always check automatic face masks before sharing. No face detector can promise full coverage
+- **Music plays every time**: after moving the timeline, music could come in late or stay silent while the picture played. It now starts with the picture, including when you tap Play while the timeline is still gliding
+- **Music follows the video**: if your music runs to the end, it now carries on to the new end when the video gets longer, for as long as the song lasts. That covers making a photo longer, adding or copying clips, and slowing a clip down. Music you ended early stays where it is
+- **Smoother gliding**: a flicked timeline stops at either end of the video
 
-Your projects open as before. No internet permission is added.
+Your projects open as before. In a draft where the music already stops short, drag its end to the end of the video once and it will follow from then on. No internet permission is added.
 
 Sound packs for MUSIC › PACKS are attached below too: Ambience, Cinematic & More and Music Pack 1.
 
